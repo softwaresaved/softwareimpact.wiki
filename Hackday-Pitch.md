@@ -8,7 +8,13 @@ How might we find out?
    * [ScholarNinja](https://github.com/ScholarNinja), [ScienceToolbox](http://sciencetoolbox.org/), [ContentMine](http://contentmine.org/) 
 * Grab a representative set of papers
 * See if they mention software
-* Count the citations and compare
+   * Perhaps split between open source / closed source, mentions in main text vs footnotes vs references
+* Count the citations and compare with the average
+
+What will we create?
+* Script / workflow to let others try this
+* A representative dataset
+* Some initial findings 
 
 There are also prototype tools to measure impact/occurence of software papers: 
 * [software.lagotto.io](http://software.lagotto.io) 
