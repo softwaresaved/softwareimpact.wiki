@@ -16,7 +16,7 @@ What will we create?
 * A representative dataset
 * Some initial findings 
 
-There are also prototype tools to measure impact/occurence of software papers: 
+There are also prototype tools to measure impact/occurence of software papers, alt-metrics: 
 * [software.lagotto.io](http://software.lagotto.io) 
 * [parascope.io](http://parascope.io) 
 * [det.labs.crossref.org](http://det.labs.crossref.org)
