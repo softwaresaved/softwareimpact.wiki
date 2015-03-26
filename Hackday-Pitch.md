@@ -14,7 +14,7 @@ How might we find out?
 What will we create?
 * Script / workflow to let others try this
 * A representative dataset
-* Some initial findings 
+* Some initial findings on what attributes might correlate with citation rate
 
 There are also prototype tools to measure impact/occurence of software papers, alt-metrics: 
 * [software.lagotto.io](http://software.lagotto.io) 
